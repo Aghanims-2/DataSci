@@ -1,0 +1,13 @@
+# pandas and scikit-learn versions are the ones printed by the notebook (cell 1).
+# The others were not recorded; minimum versions are given. Pin them with
+#   pip freeze
+# from your own environment if you want an exact match.
+pandas==3.0.5
+scikit-learn==1.9.1
+numpy>=2.0
+scipy>=1.13
+matplotlib>=3.8
+seaborn>=0.13
+joblib>=1.4
+streamlit>=1.40
+jupyter

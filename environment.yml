@@ -1,0 +1,10 @@
+# Reconstructed after the original environment file was lost.
+# Replace with `conda env export --from-history > environment.yml` from your own environment if you have it.
+name: ids-tickets
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.11
+  - pip
+  - pip:
+      - -r requirements.txt
